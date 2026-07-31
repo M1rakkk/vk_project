@@ -1,0 +1,16 @@
+node_modules/
+dist/
+.vite/
+
+.env
+.env.local
+.env.*.local
+
+server/data/*.db
+server/data/*.db-shm
+server/data/*.db-wal
+server/data/question-images/*
+!server/data/question-images/.gitkeep
+
+.DS_Store
+*.log

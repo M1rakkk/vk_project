@@ -1,0 +1,24 @@
+{
+  "name": "@quizwave/server",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "dev": "node --watch src/index.js",
+    "start": "node src/index.js",
+    "check": "node --check src/index.js && node --check src/app.js && node --check src/config.js && node --check src/socket.js && node --check src/answers/keys.js && node --check src/realtime/lobby-notifier.js && node --check src/realtime/game-deadline-scheduler.js && node --check src/db/index.js && node --check src/db/migrate.js && node --check src/auth/sessions.js && node --check src/middleware/auth.js && node --check src/middleware/quiz-access.js && node --check src/middleware/room-access.js && node --check src/middleware/question-image-upload.js && node --check src/queries/account.js && node --check src/queries/answers.js && node --check src/queries/results.js && node --check src/queries/quizzes.js && node --check src/queries/questions.js && node --check src/queries/rooms.js && node --check src/queries/games.js && node --check src/rooms/code.js && node --check src/routes/account.js && node --check src/routes/auth.js && node --check src/routes/quizzes.js && node --check src/routes/questions.js && node --check src/routes/rooms.js && node --check src/services/game-answers.js && node --check src/services/game-results.js && node --check src/services/question-images.js && node --check src/services/quiz-readiness.js && node --check src/services/rooms.js && node --check src/services/game-start.js && node --check src/services/game-state.js && node --check src/storage/question-images.js && node --check src/validation/auth.js && node --check src/validation/quizzes.js && node --check src/validation/questions.js && node --check src/validation/question-images.js",
+    "test": "node --test test/*.test.js"
+  },
+  "dependencies": {
+    "bcryptjs": "^3.0.2",
+    "better-sqlite3": "^12.4.1",
+    "cors": "^2.8.5",
+    "dotenv": "^17.2.3",
+    "express": "^5.1.0",
+    "multer": "^2.2.0",
+    "socket.io": "^4.8.1"
+  },
+  "devDependencies": {
+    "socket.io-client": "^4.8.1"
+  }
+}
